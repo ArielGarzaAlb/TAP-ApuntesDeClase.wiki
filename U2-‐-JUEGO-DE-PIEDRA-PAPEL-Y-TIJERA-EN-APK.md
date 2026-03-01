@@ -4,7 +4,7 @@
 
 ---
 
-## 📋 Tabla de Contenidos
+##  Tabla de Contenidos
 
 - [Descripción](#descripción)
 - [Arquitectura del Código](#arquitectura-del-código)
