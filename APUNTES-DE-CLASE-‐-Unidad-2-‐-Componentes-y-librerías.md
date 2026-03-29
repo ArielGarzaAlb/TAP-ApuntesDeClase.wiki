@@ -8,7 +8,7 @@
 3. [Creación de Componentes Definidos por el Usuario](#3-creación-de-componentes-definidos-por-el-usuario)
 4. [Creación y Uso de Paquetes del Usuario](#4-creación-y-uso-de-paquetes-del-usuario)
 5. [Bibliografía](#5-bibliografía)
-6. [Códigos Usados](códigos-usados)
+6. [Códigos Usados](#6-códigos-usados)
 
 ---
 
@@ -616,7 +616,7 @@ main.py (todo mezclado)    →    main.py                       →    main.py
 7. **PyPI — Python Package Index.** (2024). *flet-charts · PyPI*. PyPI.org. Recuperado el 28 de marzo de 2026, de https://pypi.org/project/flet-charts/ *(Documentación del paquete de integración Flet-Matplotlib)*
 
 ---
-## Códigos Usados:
+## 6. Códigos Usados
 [componentesClases.py](https://github.com/user-attachments/files/26327248/componentesClases.py)
 [componentesDataClasses.py](https://github.com/user-attachments/files/26327249/componentesDataClasses.py)
 [dashboardEjemplo.py](https://github.com/user-attachments/files/26327250/dashboardEjemplo.py)
